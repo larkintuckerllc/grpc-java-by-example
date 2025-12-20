@@ -1,4 +1,4 @@
-package com.example.helloworld;
+package com.example;
 
 import io.grpc.Server;
 import io.grpc.ServerBuilder;
