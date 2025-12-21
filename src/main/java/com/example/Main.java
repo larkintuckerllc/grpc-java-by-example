@@ -13,7 +13,6 @@ public class Main {
                 .addService(new GreeterImpl())
                 .build()
                 .start();
-        server.awaitTermination();
         Runtime.getRuntime().addShutdownHook(new Thread(() -> {
             try {
                 server.shutdown().awaitTermination(30, TimeUnit.SECONDS);
@@ -21,5 +20,6 @@ public class Main {
                 Thread.currentThread().interrupt();
             }
         }));
+        server.awaitTermination();
     }
 }
